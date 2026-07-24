@@ -1,3 +1,4 @@
+# Proyecto Final - Detección y Seguimiento del Balón en Partidos de Fútbol
 # Preparación del Dataset SoccerNet Tracking a Formato YOLO
 
 Este repositorio contiene un pipeline de procesamiento de datos diseñado para convertir el dataset oficial de **SoccerNet Tracking (2023)** a un **formato YOLO estándar** para tareas de detección y seguimiento de objetos (enfocado específicamente en la detección de la pelota y análisis deportivo por visión artificial).
